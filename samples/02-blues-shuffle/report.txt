@@ -1,0 +1,27 @@
+LEOPOLD VIII — 02-blues-shuffle
+Title: River Street Shuffle
+OK: true
+Tracks: 6
+Notes: 638
+Bars: 56
+Duration beats: 224
+Tempo: 72
+
+Fixes:
+- added muted Chords track
+- Harmonica: breath hygiene
+- Bass: merged pulsing sustains
+- note lengths
+- humanization
+- cc curves
+- ritardando
+
+Issues:
+- [fixed] Added a muted reference Chords MIDI track from the section progressions.
+- [fixed] Normalized DAW-portable tracks, GM programs, section markers, and the muted Chords reference.
+- [fixed] Shortened over-long holds and added breath gaps on Harmonica.
+- [fixed] Merged 4 same-pitch bar-line re-strikes on Bass.
+- [fixed] Applied default melodic and short-note lengths.
+- [fixed] Applied one light deterministic humanization pass (bass and drums kept tighter).
+- [fixed] Wrote sparse CC1 dynamics and CC11 expression phrase curves.
+- [fixed] Added a gentle 3-bar ritardando into the final downbeat.
