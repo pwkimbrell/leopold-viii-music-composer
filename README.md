@@ -6,7 +6,7 @@ Flat song generators in the Suno style output a baked stereo mix. That mix is ha
 
 The project grew out of Patrick Kimbrell's real studio workflow composing full multi-track instrumental releases with his Grok-powered composer bot **Leopold**. It is powered by **xAI's Grok API (`grok-4.20`)** paired with a deterministic musical validation and export engine.
 
-This repository is the public showcase: workbench screenshots, DAW notes, and three live Grok-composed scores you can download and audition.
+This repository is the public showcase for **LEOPOLD VIII - Music Composer**: overview, workbench screenshots, DAW compatibility, and links to Patrick's live published catalog composed with Leopold.
 
 ## Phase 1 Workbench Preview
 
@@ -14,13 +14,24 @@ The Phase 1 local workbench takes a storyline, mood, ensemble, key, tempo, and o
 
 ![LEOPOLD VIII Phase 1 Workbench](docs/phase1-workbench.png)
 
-## Live Grok-Composed Samples
+## Listen to the Live Leopold-Composed Catalog
 
-Fresh multi-track MIDI (Type 1), MusicXML, and validation reports generated with the upgraded grok-4.20-0309-reasoning engine are being uploaded now.
+**Flagship showpiece:** [*Shine Forth in Darkness*](https://pwkimbrell.com/shine-forth-in-darkness/)
+
+Patrick Kimbrell's 11-track orchestral album **[*Shine Forth in Darkness*](https://pwkimbrell.com/shine-forth-in-darkness/)** is the flagship showpiece and musical standard that **LEOPOLD VIII - Music Composer** is built around. It was composed and arranged with Leopold into full multi-track orchestral MIDI and conductor scores, realized through studio orchestral libraries in Musio Complete, and mastered in Flowave DAW.
+
+Every released song and orchestral album in Patrick Kimbrell's published catalog was composed and arranged with Leopold, turning rough guitar sketches, melodies, and storylines into separated multi-track MIDI (Type 1) and MusicXML sessions realized through real studio instruments in **Musio Complete** and **Flowave**.
+
+Because **LEOPOLD VIII - Music Composer** writes editable tracks meant to drive real DAW sample libraries, hearing the released catalog shows what those exported tracks sound like in a real studio workflow.
+
+- **X Articles (Full Composition Stories & Releases):** [https://x.com/pwkimbrell](https://x.com/pwkimbrell)
+- **Official Website & Catalog:** [https://pwkimbrell.com](https://pwkimbrell.com)
+- **YouTube Releases:** [https://youtube.com/@pwkimbrell](https://youtube.com/@pwkimbrell)
+- **Pond5 Licensing Catalog:** [https://www.pond5.com/artist/pwkimbrell?ref=pwkimbrell](https://www.pond5.com/artist/pwkimbrell?ref=pwkimbrell)
 
 ## Deterministic Musical Guardrails
 
-Grok writes the musical idea. A deterministic engine then checks and repairs the MIDI so the files are playable on real instruments. Each sample's `report.txt` records the same class of post-generation work:
+Grok writes the musical idea. A deterministic engine then checks and repairs the MIDI so the files are playable on real instruments. The validation report records the same class of post-generation work:
 
 - **Playable range and shrill-note control.** Notes are clamped into each instrument's playable range, and high notes that would scream are velocity-capped.
 - **Breath hygiene on winds, brass, and harmonica.** Over-long holds are shortened and natural breath gaps are inserted so Flute, Oboe, French Horn, Harmonica, and Low Whistle can actually phrase.
@@ -53,12 +64,7 @@ Typical first steps:
 
 ## Creator & Live Catalog
 
-Built by **Patrick Kimbrell** (`@pwkimbrell`).
-
-- X / Full Composition Articles: [https://x.com/pwkimbrell](https://x.com/pwkimbrell)
-- Website: [https://pwkimbrell.com](https://pwkimbrell.com)
-- YouTube: [https://youtube.com/@pwkimbrell](https://youtube.com/@pwkimbrell)
-- Pond5: [https://www.pond5.com/artist/pwkimbrell?ref=pwkimbrell](https://www.pond5.com/artist/pwkimbrell?ref=pwkimbrell)
+Built by **Patrick Kimbrell** (`@pwkimbrell`). Hear the released catalog through the links in **Listen to the Live Leopold-Composed Catalog**.
 
 ## Copyright & Ownership
 
