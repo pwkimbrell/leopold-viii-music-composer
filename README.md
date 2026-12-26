@@ -1,71 +1,46 @@
 # LEOPOLD VIII — Music Composer
 
-**LEOPOLD VIII - Music Composer** turns a musician's storyline, hummed melody, or recorded guitar/instrument sketch into **separated, editable multi-track MIDI (Type 1) and MusicXML**. You get real sheet music and DAW tracks ready for your own virtual instruments, sample libraries, and mixing workflow.
+Flat AI song generators in the Suno style hand you a locked stereo mix you cannot edit, re-orchestrate, or play through your own instruments. **LEOPOLD VIII - Music Composer** is built for real musicians and producers. It turns a storyline, hummed melody, or rough instrument sketch into **separated, editable multi-track MIDI and MusicXML**, ready for your DAW and sample libraries.
 
-Flat song generators in the Suno style output a baked stereo mix. That mix is hard to edit, re-orchestrate, or play through your own studio instruments. Leopold writes the parts: named tracks, chord markers, dynamics, and a score you can open, rewrite, and re-voice.
+Powered by **xAI's Grok API (`grok-4.20`)** and a proprietary musical validation engine born from Patrick Kimbrell's live studio workflow with his Grok composer bot **Leopold**.
 
-The project grew out of Patrick Kimbrell's real studio workflow composing full multi-track instrumental releases with his Grok-powered composer bot **Leopold**. It is powered by **xAI's Grok API (`grok-4.20`)** paired with a deterministic musical validation and export engine.
+## Hear the Flagship Album
 
-This repository is the public showcase for **LEOPOLD VIII - Music Composer**: overview, workbench screenshots, DAW compatibility, and links to Patrick's live published catalog composed with Leopold.
+**[*Shine Forth in Darkness*](https://pwkimbrell.com/shine-forth-in-darkness/)** is the flagship showpiece and musical standard: an 11-track orchestral album composed and arranged with Leopold into full multi-track orchestral MIDI and conductor scores, realized through studio orchestral libraries in **Musio Complete**, and mastered in **Flowave DAW**.
 
-## Phase 1 Workbench Preview
+Thirty-two minutes of concert orchestra written as one continuous story — quiet lamplight, a voyage across the sea, tension, upheaval, stillness, and a bright choral finale. Press play, then imagine opening that same kind of session in your own studio.
 
-The Phase 1 local workbench takes a storyline, mood, ensemble, key, tempo, and optional MIDI melody seed, then returns auditionable MIDI and MusicXML plus a plain-English validation report.
+Every song and album in Patrick's catalog was composed and arranged with Leopold. Hear the finished studio releases:
 
-![LEOPOLD VIII Phase 1 Workbench](docs/phase1-workbench.png)
-
-## Listen to the Live Leopold-Composed Catalog
-
-**Flagship showpiece:** [*Shine Forth in Darkness*](https://pwkimbrell.com/shine-forth-in-darkness/)
-
-Patrick Kimbrell's 11-track orchestral album **[*Shine Forth in Darkness*](https://pwkimbrell.com/shine-forth-in-darkness/)** is the flagship showpiece and musical standard that **LEOPOLD VIII - Music Composer** is built around. It was composed and arranged with Leopold into full multi-track orchestral MIDI and conductor scores, realized through studio orchestral libraries in Musio Complete, and mastered in Flowave DAW.
-
-Every released song and orchestral album in Patrick Kimbrell's published catalog was composed and arranged with Leopold, turning rough guitar sketches, melodies, and storylines into separated multi-track MIDI (Type 1) and MusicXML sessions realized through real studio instruments in **Musio Complete** and **Flowave**.
-
-Because **LEOPOLD VIII - Music Composer** writes editable tracks meant to drive real DAW sample libraries, hearing the released catalog shows what those exported tracks sound like in a real studio workflow.
-
+- **Flagship Album — *Shine Forth in Darkness*:** [https://pwkimbrell.com/shine-forth-in-darkness/](https://pwkimbrell.com/shine-forth-in-darkness/)
 - **X Articles (Full Composition Stories & Releases):** [https://x.com/pwkimbrell](https://x.com/pwkimbrell)
 - **Official Website & Catalog:** [https://pwkimbrell.com](https://pwkimbrell.com)
 - **YouTube Releases:** [https://youtube.com/@pwkimbrell](https://youtube.com/@pwkimbrell)
 - **Pond5 Licensing Catalog:** [https://www.pond5.com/artist/pwkimbrell?ref=pwkimbrell](https://www.pond5.com/artist/pwkimbrell?ref=pwkimbrell)
 
-## Deterministic Musical Guardrails
+## Why It's Different
 
-Grok writes the musical idea. A deterministic engine then checks and repairs the MIDI so the files are playable on real instruments. The validation report records the same class of post-generation work:
+- **Real editable parts, not baked audio:** Named multi-track MIDI (Type 1) and printable MusicXML scores you can re-voice, rewrite, and mix like a real session.
+- **Playable by design:** Proprietary musical validation ensures parts respect real instrument ranges, phrasing, and expressive dynamics—not robotic note dumps.
+- **Your sound, your DAW:** Built to drop straight into **Musio Complete**, **Flowave**, **ACE Studio**, Logic Pro, GarageBand, Reaper, Cubase, Ableton Live, MuseScore, Dorico, and Sibelius.
+- **Proven in a real studio:** Grounded in a published instrumental catalog rather than a toy demo, now being packaged into a native iOS and macOS app with flexible pay-as-you-go song credits.
 
-- **Playable range and shrill-note control.** Notes are clamped into each instrument's playable range, and high notes that would scream are velocity-capped.
-- **Breath hygiene on winds, brass, and harmonica.** Over-long holds are shortened and natural breath gaps are inserted so Flute, Oboe, French Horn, Harmonica, and Low Whistle can actually phrase.
-- **Merged same-pitch bar-line re-strikes.** Bass and orchestral low strings keep a continuous line instead of restarting the same pitch at every bar line.
-- **Expressive curves and light humanization.** Sparse CC1 (dynamics) and CC11 (expression) phrase curves are written across the arrangement, with one light deterministic humanization pass. Bass and drums stay tighter than the melodic parts.
-- **Gentle 3-bar ritardando** into the final downbeat, so the ending lands instead of stopping cold.
-- **DAW-portable MIDI Type 1.** Tracks are normalized, GM programs are assigned, section markers follow the form, and a muted reference `Chords` track carries the progression for sketching.
+## Phase 1 Workbench Preview
 
-Default melodic and short-note lengths are applied as part of the same pass. The reports list every fix that ran on that composition.
+![LEOPOLD VIII Phase 1 Workbench](docs/phase1-workbench.png)
 
-## DAW & Sample Library Compatibility
+*The Phase 1 local workbench turns a storyline into auditionable multi-track MIDI and MusicXML ready for your DAW.*
 
-Standard MIDI Type 1 and MusicXML open in **Musio Complete**, **Flowave**, **ACE Studio**, Logic Pro, GarageBand, Reaper, Cubase, Ableton Live, MuseScore, Dorico, and Sibelius.
+## Status
 
-![DAW Quick-Start Guide](docs/daw-quickstart.png)
+Phase 1 composition engine and local workbench are running on `grok-4.20`.
+Native iOS & macOS App Store release is in active development.
 
-Typical first steps:
+## Creator
 
-- **Musio Complete:** Drag the `.mid` onto a new empty project and assign Musio Complete instruments with true legato to any silent track. Keep the muted `Chords` track muted unless you want a piano sketch.
-- **Flowave:** Open a new session, import the Type 1 MIDI, and map each named track to a Flowave instrument. Section markers follow the score form.
-- **ACE Studio:** Create a new project, import the MIDI, and place section names on the marker track. Solo winds stay monophonic; give chords to keys or strings.
-- **Logic Pro / GarageBand / Reaper / Cubase / Ableton Live:** Import the MIDI, keep one instrument per track, and load your own sample libraries. GM programs are a preview map.
-- **MuseScore / Dorico / Sibelius:** Open the `.musicxml` for rehearsal marks, chord symbols, and printable parts.
-
-## Roadmap
-
-- **Phase 1 (Complete):** Grok-powered multi-genre composition API (`POST /api/compose`, `POST /api/revise`, `GET /api/catalog`), deterministic MIDI Type 1 / MusicXML exporter with 6 musical guardrails, local workbench, and live 3-genre verification.
-- **V1 (Upcoming iOS & macOS App Store Release):** Native Apple app (`LEOPOLD VIII - Music Composer`) supporting storyline prompts, hummed melodies, and audio/MIDI sketch imports across 10 ensemble categories, with non-expiring Song Credit Packs and an optional capped monthly tier.
-- **V2 (Zero-Setup macOS Companion):** Automates the tedious technical DAW setup — opening Flowave, Musio Complete, or ACE Studio, creating tracks, loading instruments, and importing the multi-track MIDI — while keeping the musician in full creative control of every note, tone, and mix decision.
-
-## Creator & Live Catalog
-
-Built by **Patrick Kimbrell** (`@pwkimbrell`). Hear the released catalog through the links in **Listen to the Live Leopold-Composed Catalog**.
+Built by **Patrick Kimbrell** (`@pwkimbrell`). The composition stories and released catalog live at the links above.
 
 ## Copyright & Ownership
 
-Musicians retain creative control over their exported MIDI and MusicXML files. You are responsible for ensuring that any user-supplied melodies, audio sketches, or other source material do not infringe third-party copyrights.
+Musicians retain creative control over their exported MIDI and MusicXML files.
+You are responsible for ensuring that any user-supplied melodies, audio sketches, or other source material do not infringe third-party copyrights.
