@@ -16,23 +16,15 @@ The Phase 1 local workbench takes a storyline, mood, ensemble, key, tempo, and o
 
 ## Live Grok-Composed Samples
 
-These three compositions were generated end-to-end with `grok-4.20-0309-non-reasoning`. Each file passed every deterministic guardrail (`OK: true`).
-
-| Sample | Title | Key | Tempo | Bars | Tracks | Notes | Files |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| **01 — Cinematic Orchestral** | *Lantern on the Road* | D major | 72 BPM | 60 | 11 | 419 | [`.mid`](samples/01-cinematic-orchestral/01-cinematic-orchestral.mid) · [`.musicxml`](samples/01-cinematic-orchestral/01-cinematic-orchestral.musicxml) · [`report.txt`](samples/01-cinematic-orchestral/report.txt) |
-| **02 — Blues Shuffle** | *River Street Shuffle* | E major | 72 BPM | 56 | 6 | 638 | [`.mid`](samples/02-blues-shuffle/02-blues-shuffle.mid) · [`.musicxml`](samples/02-blues-shuffle/02-blues-shuffle.musicxml) · [`report.txt`](samples/02-blues-shuffle/report.txt) |
-| **03 — Celtic Folk Air** | *Harbour Light Through Fog* | A minor | 72 BPM | 54 | 5 | 430 | [`.mid`](samples/03-celtic-folk-air/03-celtic-folk-air.mid) · [`.musicxml`](samples/03-celtic-folk-air/03-celtic-folk-air.musicxml) · [`report.txt`](samples/03-celtic-folk-air/report.txt) |
-
-Download a `.mid` file and drag it straight into your DAW, or open the `.musicxml` in MuseScore, Dorico, or Sibelius. Every track, chord marker, and dynamic curve is there to inspect, mute, re-voice, or rewrite.
+Fresh multi-track MIDI (Type 1), MusicXML, and validation reports generated with the upgraded grok-4.20-0309-reasoning engine are being uploaded now.
 
 ## Deterministic Musical Guardrails
 
 Grok writes the musical idea. A deterministic engine then checks and repairs the MIDI so the files are playable on real instruments. Each sample's `report.txt` records the same class of post-generation work:
 
-- **Playable range and shrill-note control.** Notes are clamped into each instrument's playable range, and high notes that would scream are velocity-capped. In *Harbour Light Through Fog*, Low Whistle and Fiddle both received range clamps, and high Low Whistle notes were velocity-capped.
+- **Playable range and shrill-note control.** Notes are clamped into each instrument's playable range, and high notes that would scream are velocity-capped.
 - **Breath hygiene on winds, brass, and harmonica.** Over-long holds are shortened and natural breath gaps are inserted so Flute, Oboe, French Horn, Harmonica, and Low Whistle can actually phrase.
-- **Merged same-pitch bar-line re-strikes.** Bass and orchestral low strings keep a continuous line instead of restarting the same pitch at every bar line. *Lantern on the Road* merged those re-strikes on Cellos and Double Bass; *River Street Shuffle* did the same on Bass.
+- **Merged same-pitch bar-line re-strikes.** Bass and orchestral low strings keep a continuous line instead of restarting the same pitch at every bar line.
 - **Expressive curves and light humanization.** Sparse CC1 (dynamics) and CC11 (expression) phrase curves are written across the arrangement, with one light deterministic humanization pass. Bass and drums stay tighter than the melodic parts.
 - **Gentle 3-bar ritardando** into the final downbeat, so the ending lands instead of stopping cold.
 - **DAW-portable MIDI Type 1.** Tracks are normalized, GM programs are assigned, section markers follow the form, and a muted reference `Chords` track carries the progression for sketching.
