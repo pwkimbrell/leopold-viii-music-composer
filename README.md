@@ -1,6 +1,6 @@
 # LEOPOLD VIII — Music Composer
 
-Flat AI song generators in the Suno style hand you a locked stereo mix you cannot edit, re-orchestrate, or play through your own instruments. **LEOPOLD VIII - Music Composer** is built for real musicians and producers. It turns a storyline, hummed melody, or rough instrument sketch into **separated, editable multi-track MIDI and MusicXML**, ready for your DAW and sample libraries.
+Audio-first AI song generators like Suno render finished audio—even when you split out stems, you are still working with baked audio rather than real, note-level parts you can rewrite, re-orchestrate, or perform through your own instruments. **LEOPOLD VIII - Music Composer** is built for real musicians and producers. It turns a storyline, hummed melody, or rough instrument sketch into **separated, editable multi-track MIDI and MusicXML**, ready for your DAW and sample libraries.
 
 Powered by **xAI's Grok API (`grok-4.20`)** and a proprietary musical validation engine born from Patrick Kimbrell's live studio workflow with his Grok composer bot **Leopold**.
 
