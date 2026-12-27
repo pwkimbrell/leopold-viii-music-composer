@@ -4,6 +4,12 @@ Audio-first AI song generators like Suno render finished audio—even when you s
 
 Powered by **xAI's Grok API (`grok-4.20`)** and a proprietary musical validation engine born from Patrick Kimbrell's live studio workflow with his Grok composer bot **Leopold**.
 
+## iPhone App Preview
+
+![LEOPOLD VIII iPhone app mockup showing New Song, arrangement preview, and export screens](docs/ios-app-mockup.png)
+
+*Design preview of the upcoming iPhone app: start a new song, listen to the arrangement, and export multi-track MIDI, MusicXML, or preview audio.*
+
 ## Hear the Flagship Album
 
 **[*Shine Forth in Darkness*](https://pwkimbrell.com/shine-forth-in-darkness/)** is the flagship showpiece and musical standard: an 11-track orchestral album composed and arranged with Leopold into full multi-track orchestral MIDI and conductor scores, realized through studio orchestral libraries in **Musio Complete**, and mastered in **Flowave DAW**.
@@ -24,12 +30,6 @@ Every song and album in Patrick's catalog was composed and arranged with Leopold
 - **Playable by design:** Proprietary musical validation ensures parts respect real instrument ranges, phrasing, and expressive dynamics—not robotic note dumps.
 - **Your sound, your DAW:** Built to drop straight into **Musio Complete**, **Flowave**, **ACE Studio**, Logic Pro, GarageBand, Reaper, Cubase, Ableton Live, MuseScore, Dorico, and Sibelius.
 - **Proven in a real studio:** Grounded in a published instrumental catalog rather than a toy demo, now being packaged into a native iOS and macOS app with flexible pay-as-you-go song credits.
-
-## Phase 1 Workbench Preview
-
-![LEOPOLD VIII Phase 1 Workbench](docs/phase1-workbench.png)
-
-*The Phase 1 local workbench turns a storyline into auditionable multi-track MIDI and MusicXML ready for your DAW.*
 
 ## Status
 
